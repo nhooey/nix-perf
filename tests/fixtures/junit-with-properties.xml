@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="sample.suite" tests="1" failures="0" errors="0" time="0.123">
+    <properties>
+      <property name="env" value="test"/>
+    </properties>
+    <testcase classname="sample.suite" name="passes" time="0.123"/>
+    <system-out>hello stdout</system-out>
+    <system-err>hello stderr</system-err>
+  </testsuite>
+</testsuites>

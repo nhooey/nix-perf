@@ -1,0 +1,21 @@
+{
+  "results": [
+    {
+      "attr": "app-jvm",
+      "type": "EVAL",
+      "duration": 0.42
+    },
+    {
+      "attr": "app-jvm",
+      "type": "BUILD",
+      "duration": 3.5,
+      "cacheStatus": "notBuilt"
+    },
+    {
+      "attr": "packages.app-native",
+      "type": "BUILD",
+      "duration": 1.25,
+      "cacheStatus": "cached"
+    }
+  ]
+}

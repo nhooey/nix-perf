@@ -1,0 +1,18 @@
+{
+  "pins": {
+    "git-perf": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "kaihowl",
+        "repo": "git-perf"
+      },
+      "branch": "master",
+      "submodules": false,
+      "revision": "94e4c12e7f73e23766a8902c2fbc8e8240941f9e",
+      "url": "https://github.com/kaihowl/git-perf/archive/94e4c12e7f73e23766a8902c2fbc8e8240941f9e.tar.gz",
+      "hash": "sha256-6eTFe0PM2nPTA6eNzHg+0mQZxFTKKzV8+gAfGmufAOg="
+    }
+  },
+  "version": 8
+}

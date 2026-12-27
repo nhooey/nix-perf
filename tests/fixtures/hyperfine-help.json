@@ -1,0 +1,14 @@
+{
+  "results": [
+    {
+      "name": "app-jvm",
+      "command": "/nix/store/00000000000000000000000000000000-app-jvm/bin/app --help",
+      "mean": 0.4521
+    },
+    {
+      "name": "app-native",
+      "command": "/nix/store/11111111111111111111111111111111-app-native/bin/app --help",
+      "mean": 0.0123
+    }
+  ]
+}
