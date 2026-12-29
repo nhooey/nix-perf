@@ -78,6 +78,10 @@ perfEval.config.build.devShell
 | `perf-report`           | `gitPerf`  | Renders self-contained HTML trend charts via `git perf report` under `$XDG_CACHE_HOME/<project>/stats/`.  |
 | `perf-sync`             | `gitPerf`  | Opt-in `pull`, `push`, or `both` sync for `refs/notes/perf-v3`.                                           |
 
+## Architecture
+
+See [docs/architecture.md](docs/architecture.md) for the architectural design rationale and closure trade-offs behind `nix-perf`.
+
 ## Verification
 
 ```bash
